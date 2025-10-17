@@ -1,0 +1,28 @@
+CMake Warning in C:/Users/gosik/OneDrive/Desktop/Expense tracker app/ExpenseTracker/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/gosik/OneDrive/Desktop/Expense tracker app/ExpenseTracker/android/app/.cxx/RelWithDebInfo/5v2f2b1g/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/./
+
+  has 198 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    C_/Users/gosik/OneDrive/Desktop/Expense_tracker_app/ExpenseTracker/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
+CMake Warning in C:/Users/gosik/OneDrive/Desktop/Expense tracker app/ExpenseTracker/node_modules/react-native-screens/android/src/main/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/gosik/OneDrive/Desktop/Expense tracker app/ExpenseTracker/android/app/.cxx/RelWithDebInfo/5v2f2b1g/arm64-v8a/rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir/./
+
+  has 186 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    C_/Users/gosik/OneDrive/Desktop/Expense_tracker_app/ExpenseTracker/node_modules/react-native-screens/common/cpp/react/renderer/components/rnscreens/RNSScreenStackHeaderSubviewShadowNode.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
